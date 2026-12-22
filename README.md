@@ -71,7 +71,7 @@
 
 Backend реализован по принципам Clean Architecture, frontend — SPA на Vanilla JavaScript. Обмен событиями в реальном времени через WebSocket и Redis Pub/Sub.
 
-**Live Demo**: pulseportal.ru · API: Swagger
+**Live Demo**: [pulseportal.ru](https://pulseportal.ru/) · API: [Swagger](https://pulseportal.ru/docs)
 
 **Stack**: Python • FastAPI • SQLAlchemy 2.0 • PostgreSQL • Redis • WebSocket • Dishka • Alembic • Docker • Nginx • Vanilla JavaScript
 
