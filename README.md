@@ -67,12 +67,13 @@
 
 ## [Corporate Messenger (Pulse Messenger)](https://github.com/KseniiaSedova/pulse-messenger)
 
-Корпоративный мессенджер с веб-клиентом, построенный на FastAPI и WebSocket. Поддерживает регистрацию и JWT-аутентификацию, личные и групповые чаты, обмен файлами, статусы прочтения сообщений, управление контактами и работу в режиме реального времени. Backend реализован по принципам Clean Architecture, frontend — одностраничное приложение на Vanilla JavaScript.
+Корпоративный мессенджер с адаптивным веб-клиентом, личными и групповыми чатами, обменом файлами, опросами, корпоративной лентой и push-уведомлениями. Поддерживает регистрацию по приглашениям, управление сотрудниками, разграничение доступа и серверные сессии.
 
-**Live Demo:**  https://pulseportal.ru/ 
-**Документация:** https://pulseportal.ru/docs
+Backend реализован по принципам Clean Architecture, frontend — SPA на Vanilla JavaScript. Обмен событиями в реальном времени через WebSocket и Redis Pub/Sub.
 
-**Stack:** FastAPI • SQLAlchemy 2.0 • PostgreSQL • WebSocket • JWT • Docker • Nginx • Vanilla JavaScript
+**Live Demo**: pulseportal.ru · API: Swagger
+
+**Stack**: Python • FastAPI • SQLAlchemy 2.0 • PostgreSQL • Redis • WebSocket • Dishka • Alembic • Docker • Nginx • Vanilla JavaScript
 
 ---
 ## [Billing Service](https://github.com/vvlrff/graduate_work)
